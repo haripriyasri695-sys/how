@@ -1,0 +1,12 @@
+{
+  "name": "vyapari-voice-support",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A multilingual AI customer-support agent for neighbourhood Indian businesses.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vyapari Voice Support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">AI FOR BHARAT'S BUSINESSES</p>
+          <h1>Vyapari<br /><em>Voice Support.</em></h1>
+          <p class="hero-copy">A multilingual support companion for neighbourhood businesses.</p>
+        </div>
+        <div id="app-status" class="status"><span></span> Checking AI status…</div>
+      </section>
+
+      <section class="workspace" aria-label="Support console">
+        <div class="chat-card">
+          <header class="card-header">
+            <div class="brand-mark">V</div>
+            <div><h2>Vyapari Assistant</h2><p>Usually replies instantly</p></div>
+            <select id="language" aria-label="Reply language">
+              <option value="en">English</option>
+              <option value="te">తెలుగు</option>
+              <option value="hi">हिन्दी</option>
+            </select>
+          </header>
+
+          <div id="messages" class="messages" aria-live="polite"></div>
+
+          <div class="quick-actions" aria-label="Quick questions">
+            <button data-question="Where is my order?">Track my order</button>
+            <button data-question="Is this product available?">Check availability</button>
+            <button data-question="I want to return my order">Return an order</button>
+          </div>
+          <form id="chat-form" class="composer">
+            <button id="voice-button" class="voice-button" type="button" title="Speak your question" aria-label="Speak your question">⌁</button>
+            <input id="message-input" autocomplete="off" placeholder="Ask about an order or product…" />
+            <button class="send-button" type="submit">Send <span>↗</span></button>
+          </form>
+          <p id="voice-hint" class="voice-hint">Tip: Try “Where is ORD-1024?”</p>
+        </div>
+
+        <aside class="owner-panel">
+          <div class="panel-title"><div><p class="eyebrow">OWNER VIEW</p><h2>Needs attention</h2></div><span id="ticket-count" class="ticket-count">0</span></div>
+          <p class="panel-copy">Complex queries are handed to the shop owner, with the conversation context.</p>
+          <div id="tickets" class="tickets"><p class="empty-state">No escalations yet. You’re all caught up.</p></div>
+          <div class="demo-data">
+            <p>Try these demo order IDs</p>
+            <code>ORD-1024</code><code>ORD-2048</code>
+          </div>
+        </aside>
+      </section>
+
+      <section class="how-it-works">
+        <p class="eyebrow">WHAT THIS DEMO SHOWS</p>
+        <div class="feature-grid">
+          <article><b>01</b><h3>Understands support intent</h3><p>Order, product and return questions each receive a useful response.</p></article>
+          <article><b>02</b><h3>Checks business data</h3><p>It looks up orders in a small local database—later, this becomes a real tool call.</p></article>
+          <article><b>03</b><h3>Escalates safely</h3><p>When it cannot solve an issue, the owner receives a concise support ticket.</p></article>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
